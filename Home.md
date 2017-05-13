@@ -1,6 +1,6 @@
 ## Branches
-* master 
-* test0 --> to make fake response function for sideband
+* master scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_base4copy
+* test0 scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_git_swap_resfunc --> to make fake response function for sideband
 
 ## To do
 * include x10stat app --> to check uncertainty
@@ -10,6 +10,5 @@
 
 ## master vs branch
 * in master, FitSample::GetSampleBreakdown updated, test0 is outdate
-
 
 
