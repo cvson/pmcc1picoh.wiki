@@ -5,7 +5,7 @@
 
 ## To do
 * include true info source code
-* create branch for response function test
+* create branch for test selection without vertex activity
 * create branch for NEUT 532 fake data test? or tag?
 
 ## master vs branch
