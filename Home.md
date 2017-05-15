@@ -1,6 +1,7 @@
 ## Branches
 * master scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_base4copy
 * test0 scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_git_swap_resfunc --> to make fake response function for sideband
+* resfunc scbn::pmcc1picoh_git_resfunc --> check response function
 
 ## To do
 * include true info source code
@@ -9,5 +10,4 @@
 
 ## master vs branch
 * in master, FitSample::GetSampleBreakdown updated, test0 is outdate
-
 
