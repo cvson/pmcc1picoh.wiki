@@ -3,8 +3,7 @@
 * test0 scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_git_swap_resfunc --> to make fake response function for sideband
 
 ## To do
-* include x10stat app --> to check uncertainty
-* include neut532vsneutPlot app
+* include true info source code
 * create branch for response function test
 * create branch for NEUT 532 fake data test? or tag?
 
