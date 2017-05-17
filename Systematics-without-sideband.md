@@ -4,10 +4,10 @@
 * Detector response 
 
 ### Flux (ana1x)
-1. t2kpre_MkEnuHist_ana1x.C 
-2. t2kpre_FluxErr_ana1x.C
-3. t2kpre_Draw_Result_revrev_ana1x.C
-4. t2kpre_Draw_Result_revrev_ana1x_bkgonly.C
+1. t2kpre_MkEnuHist_ana1x.C --> to get spectrum
+2. t2kpre_FluxErr_ana1x.C --> to throw based on covariance matrix
+3. t2kpre_Draw_Result_revrev_ana1x.C --> to get uncertainty on x-sec
+4. t2kpre_Draw_Result_revrev_ana1x_bkgonly.C --> to get uncertainty on bkg evt.
 
 ### X-sec:
 1. t2kpre_T2KReWeightGetCCcohRev_ana1x_allmepiless02.C / job submited in folder t2kreweight_ana1x_v1r19allmepiless02fixpotscale t2kpre_T2KReWeightGetCCcohRev_ana1x.C
