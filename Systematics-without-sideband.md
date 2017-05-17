@@ -10,7 +10,7 @@
 4. t2kpre_Draw_Result_revrev_ana1x_bkgonly.C
 
 ### X-sec:
-1. t2kpre_T2KReWeightGetCCcohRev_ana1x_allmepiless02 / t2kreweight_ana1x_v1r19allmepiless02fixpotscale t2kpre_T2KReWeightGetCCcohRev_ana1x.C
+1. t2kpre_T2KReWeightGetCCcohRev_ana1x_allmepiless02.C / job submited in folder t2kreweight_ana1x_v1r19allmepiless02fixpotscale t2kpre_T2KReWeightGetCCcohRev_ana1x.C
 2. t2kpre_T2KReWeightSysOutCCcohrevrev_ana1x.C
 3. t2kpre_T2KReWeightSysOutCCcohrevrev_ana1x_bkgonly.C
 
