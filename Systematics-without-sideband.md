@@ -20,7 +20,7 @@
 3. t2kpre_macro_systematic3_ana1xsig.cc(timing)
 4. t2kpre_detsyst_pe_getevt_cccoh_ana1xsig.C
     * t2kpre_detsyst_pe_draw_cccoh_ana1xsig.C —> need cccoh_ana1x.h
-5. t2kpre_detsyst_hiteff_getevt_cccoh_ana1xsig.C
+5. t2kpre_detsyst_hiteff_getevt_cccoh_ana1xsig.C / for signal/background effect, check t2kpre_plotDetResponse_hiteff_nosb.C
     * t2kpre_detsyst_hiteff_draw_cccoh_ana1xsig.C —> need cccoh_ana1x.h
 6. t2kpre_detsyst_noise_getevt_cccoh_ana1xsig.C
     * t2kpre_detsyst_noise_draw_cccoh_ana1xsig.C —> need cccoh_ana1x.h
