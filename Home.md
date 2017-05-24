@@ -4,8 +4,11 @@
 * resfunc scbn::pmcc1picoh_git_resfunc --> check response function
 
 ## To do
+* move to 5.3.2 basics --> a lot of plots need to generated
+  * what's the true value in the card
+  * t2kreweight needs to generate with new uncertainty
+  * Use 
 * include true info source code
-* create branch for test selection without vertex activity
 * create branch for NEUT 532 fake data test? or tag?
 
 ## master vs branch
