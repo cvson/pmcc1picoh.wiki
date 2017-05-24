@@ -2,6 +2,7 @@
 * master scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_base4copy
 * test0 scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_git_swap_resfunc --> to make fake response function for sideband
 * resfunc scbn::pmcc1picoh_git_resfunc --> check response function
+* neut532, use neut532 as norminal, building response function, reestimate systmatics?
 
 ## To do
 * move to 5.3.2 basics --> a lot of plots need to generated
