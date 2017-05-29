@@ -15,3 +15,5 @@
 ## master vs branch
 * in master, FitSample::GetSampleBreakdown updated, test0 is outdate
 
+## file index
+* 1 numu, 2 numubar, 3, wall, 4, Ingrid, 5, nue
