@@ -19,7 +19,7 @@
 * generateDetectorResponseHitEff.cc
 * generateDetectorResponseNoise.cc
 * generateDetectorResponsePEvar.cc
-*generateDetectorResponseReco.cc
+* generateDetectorResponseReco.cc
 
 ### Miscellaneous
 * cc1picohfit.cc
