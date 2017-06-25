@@ -2,10 +2,10 @@
 Updated is here [evernote](https://www.evernote.com/shard/s243/nl/2147483647/eae945d1-7936-4066-84b9-ca2afb2ee1d9/)
 
 ## Generate detector covariance
-* t2kpre_plotAllDetUncertaintyNew.C (use birk/ veract) versionfsicombgenieana1xpionFS2trksb100mev —> latest one
+* t2kpre_plotAllDetUncertaintyNew.C (use birk/ veract) versionfsicombgenieana1xpionFS2trksb100mev —> latest one 
 ..* Match NSAMPLE in this script
-*  paFile[0] = new TFile("../inputs/detresponse_pevar_5bptheta_uncertainty.root”);
-..* /bin/generateDetectorResponsePEvar.exe /  baseTreeDet::MakeSingleHisto / t2kpre_plotDetResponse_pevar.C
+*  paFile[0] = new TFile("../inputs/detresponse_pevar_5bptheta_uncertainty.root”); 
+..* /bin/generateDetectorResponsePEvar.exe /  baseTreeDet::MakeSingleHisto / t2kpre_plotDetResponse_pevar.C 
 *  paFile[1] = new TFile("../inputs/detresponse_birks_5bptheta_uncertainty.root”);
 ..* /bin/generateDetectorResponseBirk.exe  / t2kpre_plotDetResponse_birk.C
 *  paFile[2] = new TFile("../inputs/detresponse_reco_5bptheta_uncertainty.root”);
