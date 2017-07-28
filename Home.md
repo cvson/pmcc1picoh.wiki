@@ -7,6 +7,7 @@
 * neut532-nosignal: copy from neut532 branch but fitting control samples only but with data
 * neut532-nosignal_w2: copy from neut532 branch and add w2, but this is wrong since Enu assume CCQE
 * neut532-sbhiver: clone from neut532-nosignal, using sideband from hi-veract samples
+* neut532-nosignalm2: copy from neut532-nosignal branch, and replace four sample with more than 2trk to constraint on CC DIS
 
 ## To do
 * move to 5.3.2 basics --> a lot of plots need to generated
