@@ -12,6 +12,7 @@
 * neut532-fakeoldneut: copy from neut532 branch, for make fake fit with NEUT 5.1.4.2
 * neut532-5bin: copy from neut 532 branch, use 5 bins of ptheta
 * neut532-cohxsec: clone from neut532, but using one xsec parameter for coherent
+* neut532-cohxsec-lohi: clone from neut532-cohxsec, but add sample with high vertex activity
 
 ## To do
 * move to 5.3.2 basics --> a lot of plots need to generated
