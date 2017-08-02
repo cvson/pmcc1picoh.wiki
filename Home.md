@@ -6,10 +6,12 @@
 * neut532-nosignal: copy from neut532 branch but fitting control samples only
 * neut532-nosignal: copy from neut532 branch but fitting control samples only but with data
 * neut532-nosignal_w2: copy from neut532 branch and add w2, but this is wrong since Enu assume CCQE
-* neut532-sbhiver: clone from neut532-nosignal, using sideband from hi-veract samples
+* neut532-nosignalsbhiver: clone from neut532-sbhiver, fit sideband only, using sideband from hi-veract samples
+* neut532-sbhiver: clone from neut532, using sideband from hi-veract sample
 * neut532-nosignalm2: copy from neut532-nosignal branch, and replace four sample with more than 2trk to constraint on CC DIS
 * neut532-fakeoldneut: copy from neut532 branch, for make fake fit with NEUT 5.1.4.2
 * neut532-5bin: copy from neut 532 branch, use 5 bins of ptheta
+* neut532-cohxsec: clone from neut532, but using one xsec parameter for coherent
 
 ## To do
 * move to 5.3.2 basics --> a lot of plots need to generated
