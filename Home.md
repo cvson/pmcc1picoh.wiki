@@ -13,6 +13,11 @@
 * neut532-5bin: copy from neut 532 branch, use 5 bins of ptheta
 * neut532-cohxsec: clone from neut532, but using one xsec parameter for coherent
 * neut532-cohxsec-lohi: clone from neut532-cohxsec, but add sample with high vertex activity
+* neut532-cohxsec-fixresfunc: clone from #neut532-cohxse, but not use reponse function for numubar nue, wall, ingrid
+* neut532-fixresfunc: clone from #neut532, but not use reponse function for numubar nue, wall, ingrid
+* neut532-fixresf-nosig: clone from #neut532-fixresfunc but no signal in chisq
+* neut532-fakeoldneut-nosig: clone from #neut532-fakeoldneut, but no signal
+* neut532-fixresf-nosigdt: clone from #neut532-fixresf-nosig, but use data
 
 ## To do
 * move to 5.3.2 basics --> a lot of plots need to generated
