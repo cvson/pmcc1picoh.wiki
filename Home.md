@@ -2,7 +2,7 @@
 * master scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_base4copy
 * test0 scbn::/home/cvson/cc1picoh/FIT/pmcc1picoh_git_swap_resfunc --> to make fake response function for sideband
 * resfunc scbn::pmcc1picoh_git_resfunc --> check response function
-* neut532, use ![neut532] as norminal, building response function, reestimate systmatics?
+* neut532, use ![neut532][] as norminal, building response function, reestimate systmatics?
 * neut532-nosignal: copy from neut532 branch but fitting control samples only
 * neut532-nosignal: copy from neut532 branch but fitting control samples only but with data
 * neut532-nosignal_w2: copy from neut532 branch and add w2, but this is wrong since Enu assume CCQE
