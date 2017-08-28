@@ -18,6 +18,7 @@
 * **neut532-fixresf-nosig**: clone from #neut532-fixresfunc but no signal in chisq
 * **neut532-fakeoldneut-nosig**: clone from #neut532-fakeoldneut, but no signal
 * **neut532-fixresf-nosigdt**: clone from #neut532-fixresf-nosig, but use data
+* **neut532-rhc**: clone from #neut532, for anti-neutrino mode
 
 [1]: https://github.com/cvson/pmcc1picoh/tree/neut532 "neut532"
 
