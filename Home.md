@@ -7,14 +7,14 @@
 * **neut532-nosignaldt**: copy from [neut532][1] branch but fitting control samples only but with data
 * **neut532-nosignal_w2**: copy from [neut532][1] branch and add w2, but this is wrong since Enu assume CCQE
 * **neut532-nosignalsbhiver**: clone from neut532-sbhiver, fit sideband only, using sideband from hi-veract samples
-* **neut532-sbhiver**: clone from neut532, using sideband from hi-veract sample
+* **neut532-sbhiver**: clone from [neut532][1], using sideband from hi-veract sample
 * **neut532-nosignalm2**: copy from neut532-nosignal branch, and replace four sample with more than 2trk to constraint on CC DIS
 * **neut532-fakeoldneut**: copy from neut532 branch, for make fake fit with NEUT 5.1.4.2
-* **neut532-5bin**: copy from neut 532 branch, use 5 bins of ptheta, res. func. fixed, check fitparam/src/XsecParameters.cc
-* **neut532-cohxsec**: clone from neut532, but using one xsec parameter for coherent
+* **neut532-5bin**: copy from [neut532][1] branch, use 5 bins of ptheta, res. func. fixed, check fitparam/src/XsecParameters.cc
+* **neut532-cohxsec**: clone from [neut532][1], but using one xsec parameter for coherent
 * **neut532-cohxsec-lohi**: clone from neut532-cohxsec, but add sample with high vertex activity
 * **neut532-cohxsec-fixresfunc**: clone from #neut532-cohxse, but not use reponse function for numubar nue, wall, ingrid
-* **neut532-fixresfunc**: clone from #neut532, but not use reponse function for numubar nue, wall, ingrid
+* **neut532-fixresfunc**: clone from [neut532][1], but not use reponse function for numubar nue, wall, ingrid
 * **neut532-fixresf-nosig**: clone from #neut532-fixresfunc but no signal in chisq
 * **neut532-fakeoldneut-nosig**: clone from #neut532-fakeoldneut, but no signal
 * **neut532-fixresf-nosigdt**: clone from #neut532-fixresf-nosig, but use data
@@ -22,7 +22,7 @@
 * **neut532-fixresf-fin5bin** clone from neut532-fixresf, six samples (3 low veract and 3 high veract), 5bins
 * **neut532-sbhiver5bin**
 * **neut532-lohimuang-5bin**: clone from #neut532-5bin, using both hi-veract and lo-veract
-* **neut532-rhc**: clone from #neut532, for anti-neutrino mode
+* **neut532-rhc**: clone from [neut532][1], for anti-neutrino mode, response function is not fixed yet
 
 
 [1]: https://github.com/cvson/pmcc1picoh/tree/neut532 "neut532"
