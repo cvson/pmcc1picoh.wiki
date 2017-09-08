@@ -23,6 +23,8 @@
 * **neut532-sbhiver5bin**
 * **neut532-lohimuang-5bin**: clone from #neut532-5bin, using both hi-veract and lo-veract
 * **neut532-rhc**: clone from [neut532][1], for anti-neutrino mode, response function is not fixed yet
+* **pmcc1picoh_git_neut532-fixresf-fin3bin**: clone from #neut532-fixresf-fin5b with 3bins
+* **pmcc1picoh_git_neut532-fixresf-fin3binMIG**: clone from #pmcc1picoh_git_neut532-fixresf-fin3bin, but sample is migrated with additional proton. Response function is using with nominal MC. Expect small effect?
 
 
 [1]: https://github.com/cvson/pmcc1picoh/tree/neut532 "neut532"
