@@ -25,7 +25,8 @@
 * **neut532-rhc**: clone from [neut532][1], for anti-neutrino mode, response function is not fixed yet
 * **pmcc1picoh_git_neut532-fixresf-fin3bin**: clone from #neut532-fixresf-fin5b with 3bins
 * **pmcc1picoh_git_neut532-fixresf-fin3binMIG**: clone from #pmcc1picoh_git_neut532-fixresf-fin3bin, but sample is migrated with additional proton. Response function is using with nominal MC. Expect small effect?
-* **pmcc1picoh_git_neut532-fixresf-fin3binFAK]** clone from #pmcc1picoh_git_neut532-fixresf-fin3bin, check fake data with shifted nominal MC
+* **pmcc1picoh_git_neut532-fixresf-fin3binFAK** clone from #pmcc1picoh_git_neut532-fixresf-fin3bin, check fake data with shifted nominal MC
+* **neut532-fixresf-fin3binDATA** clone from #pmcc1picoh_git_neut532-fixresf-fin3bin, to check fit w/ real data in sideband
 
 
 [1]: https://github.com/cvson/pmcc1picoh/tree/neut532 "neut532"
